@@ -29,7 +29,7 @@
     "presentation": "100 unidades",
     "description": "Toxina botulínica tipo A liofilizada para uso profesional.",
     "image": "xeomin.webp",
-    "visible": true,
+    "visible": false,
     "available": true
   },
   {
@@ -161,7 +161,7 @@
     "presentation": "1 jeringa de 0.8 ml",
     "description": "Jeringa en gel de carboximetilcelulosa para uso profesional.",
     "image": "radiesse-08.webp",
-    "visible": true,
+    "visible": false,
     "available": true
   },
   {
@@ -172,7 +172,7 @@
     "presentation": "1 jeringa de 1.5 ml",
     "description": "Jeringa en gel de carboximetilcelulosa para uso profesional.",
     "image": "radiesse-15.webp",
-    "visible": true,
+    "visible": false,
     "available": true
   },
   {
